@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isang Daang Tula Para Kay Irog</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Lora:ital@0;1&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <a class="brand" href="#home">Irog</a>
+ <button id="menu" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+ <nav id="nav"><a href="#home">Home</a><a href="#collection">The Collection</a><a href="#chapters">Chapters</a><a href="#favorites">Favorites</a><a href="#about">About</a></nav>
+</header>
+<main>
+<section data-view="home">
+ <div class="hero">
+  <img src="assets/sprig.svg" alt="">
+  <div><h1>Isang Daang Tula<br>Para Kay Irog</h1>
+  <p class="sub">One Hundred Poems for the One I Will Always Choose</p>
+  <p>A collection of words, memories, promises, and love, written for Gabrielle Louise Moreno.</p>
+  <a class="btn" href="#collection">Enter the Collection</a>
+  <p class="sub small">For Louise</p></div>
+  <img src="assets/sprig.svg" alt="" class="flip">
+ </div>
+ <article class="page"><h2>Dedication</h2>
+  <p>Louise, these poems are for you. You have become an important part of my life, and each poem here is another way of saying so: in love, admiration, gratitude, promises, and the quiet beauty of choosing you every day.</p>
+  <p id="letterlink"><a href="#letter">Read the letter before the poems</a></p></article>
+ <article class="page"><h2>The collection</h2><p lang="tl">Koleksyon ng mga tulang ginawa ng may-akda mula ika-22 ng Mayo sa taong 2026. Mga tulang nais niyang iparating sa kaniyang minamahal na si Moreno.</p>
+  <div class="chapters"></div>
+  <p><a href="#doctor">For My Future Doctor</a> &nbsp; <a href="#final">The Final Page</a></p></article>
+</section>
+<section data-view="collection" hidden>
+ <h2>The Collection</h2>
+ <div class="tools">
+  <input id="q" type="search" placeholder="Search number, title, chapter, or words" aria-label="Search poems">
+  <select id="filter" aria-label="Filter by chapter"></select>
+  <button class="btn rose" id="random">Read a Random Poem</button>
+ </div>
+ <p id="progress"></p><progress id="bar" max="100" value="0" aria-label="Reading progress"></progress>
+ <div id="list"></div>
+</section>
+<section data-view="chapters" hidden><h2>Chapters</h2><div class="chapters"></div></section>
+<section data-view="favorites" hidden><h2>Favorites</h2><div id="favs"></div></section>
+<section data-view="about" hidden><article class="page about"><h2>About the Author</h2>
+ <p>Carl Janrick A. Magsino, commonly known as CJ, is the author of this collection of poems. He is a first-year BSIT student at National University Manila.</p>
+
+<p>Through these poems, he expresses his affection, admiration, and heartfelt promises to his favorite doctor, Gabrielle Louise Moreno. Each piece is a reflection of the love he holds for her, capturing the little things that make her special, the moments they have shared and the dreams he hopes to fulfill alongside her.</p>
+
+<p>Written with sincerity and inspired by the many ways love can be expressed, this collection serves as more than just an arrangement of poems. It is a compilation of thoughts, feelings, memories, promises, and words that he may not always find the opportunity to say out loud. Every poem carries a part of his heart, written with the intention of reminding Louise how deeply she is cherished and how much she means to him.</p>
+
+<p>Through this collection, he hopes that his words will reach her heart, bring a smile to her face and remind her that she is loved in ways that words will never measure. Above all, he hopes these poems will remain a lasting reminder of his willingness to grow with her and his promise to keep choosing her through the years.</p>
+
+<p>For his favorite doctor, his greatest inspiration and the person he hopes to share many more chapters of life with.</p></article></section>
+<section data-view="letter" hidden><article class="page"><h2>A Letter Before the Poems</h2><div id="letter" class="poem"></div><a class="btn" href="#collection">Turn to the poems</a></article></section>
+<section data-view="doctor" hidden><h2>For My Future Doctor</h2><div id="doctor"></div></section>
+<section data-view="final" hidden><article class="page center"><img src="assets/sprig.svg" alt="" width="60"><h2>The Final Page</h2>
+ <blockquote><p id="message"></p></blockquote><p class="sub">I love you, my favorite person.</p><a class="btn" href="#home">Return to the first page</a></article></section>
+<section data-view="read" hidden>
+ <div class="tools"><button id="smaller">A−</button><button id="larger">A+</button><button id="width">Width</button><button id="theme">Light / dark</button></div>
+ <article class="page" id="reader" aria-live="polite"></article>
+</section>
+</main>
+<footer>Isang Daang Tula Para Kay Irog<br>From Mocha, For Louise</footer>
+<script src="poems.js"></script><script src="script.js"></script>
+</body></html>

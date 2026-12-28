@@ -1,0 +1,47 @@
+/* Forest green leads, dusty pink answers */
+:root{--forest:#234B3A;--leaf:#52785D;--rose:#D99AA6;--blush:#F2D5DA;--bg:#FFF9F1;--card:#F6EFE6;--ink:#263B30;--muted:#79665D;--head:#234B3A;--size:1.15rem}
+body.dark{--bg:#14241c;--card:#1d3228;--ink:#F6EFE6;--muted:#cbbbb1;--head:#E8B7C1;--blush:#4a3038}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg) radial-gradient(#79665d14 1px,transparent 1px) 0 0/6px 6px;color:var(--ink);font:1rem/1.7 Lora,Georgia,serif}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;color:var(--head);line-height:1.15;margin:.5em 0}
+h1{font-size:clamp(2.6rem,7vw,4.8rem)}h2{font-size:2.4rem}h3{font-size:1.8rem}h4{font-size:1.4rem}a{color:var(--head)}
+header,footer{background:var(--forest);color:#FFF9F1;font-family:Poppins,sans-serif}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:.6rem 5%;border-bottom:4px solid var(--rose)}
+header a{color:#FFF9F1;text-decoration:none}.brand{font:italic 1.7rem 'Cormorant Garamond',serif}
+nav{display:flex;gap:1.4rem;font-size:.9rem}nav .on{border-bottom:2px solid var(--rose)}#menu{display:none}
+main{max-width:1000px;margin:auto;padding:2rem 5%;min-height:80vh}
+section{animation:fade .5s}@keyframes fade{from{opacity:0}}
+.hero{display:flex;align-items:center;text-align:center;gap:1rem;padding:3rem 1rem;border:1px solid var(--rose);outline:1px solid var(--leaf);outline-offset:6px;background:var(--card)}
+.hero>div{flex:1}.hero img{width:90px}.flip{transform:scaleX(-1)}.sub{font-style:italic;color:var(--muted)}
+.page{max-width:36rem;margin:3rem auto}.wide .page{max-width:48rem}.center{text-align:center}
+button,input,select,.btn{font:500 .9rem Poppins,sans-serif;padding:.6rem 1.1rem;border:1px solid var(--leaf);border-radius:3px;background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none}
+.btn{display:inline-block;background:var(--forest);color:#FFF9F1}.rose{background:var(--rose);color:#263B30}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:.6rem}input[type=search]{flex:1;min-width:14rem;cursor:text}
+progress{width:100%;accent-color:var(--rose)}
+.grid,.chapters{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:1rem}
+.card{display:block;padding:1rem;background:var(--card);border-top:4px solid var(--leaf);color:var(--ink);text-decoration:none;transition:background .2s}
+a.card:hover{background:var(--blush)}.card p{white-space:pre-line;margin:.3rem 0}.missing{opacity:.65;border-style:dashed}
+.card.alt,.alt .card{border-color:var(--rose)}
+.poem{white-space:pre-wrap;overflow-wrap:break-word;font-size:var(--size);line-height:2;margin:2rem 0}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-top:1px solid var(--rose);margin-top:2rem;padding-top:1rem}
+footer{text-align:center;padding:2rem;font-size:.85rem}
+@media(max-width:650px){#menu{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}.hero img{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Justified About the Author */
+.about p{text-align:justify;hyphens:auto}
+
+/* Gentle transitions for every interaction */
+html{scroll-behavior:smooth}
+body,header,footer,.hero,.card,.page,.poem,a,button,input,select,.btn,progress{transition:color .3s,background-color .3s,border-color .3s,opacity .3s,transform .2s,box-shadow .2s,filter .2s,max-width .4s,font-size .3s}
+a.card:hover{transform:translateY(-3px);box-shadow:0 6px 14px #234B3A26}
+button:hover,.btn:hover{filter:brightness(1.1);transform:translateY(-2px)}
+button:active,.btn:active,a.card:active{transform:scale(.97)}
+nav a:hover,.pager a:hover,.page p a:hover{opacity:.7}
+#reader>*,#list>*,#favs>*,#doctor>*,nav.open{animation:rise .45s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Cover just tall enough to keep the Dedication below the screen */
+.hero{min-height:calc(100vh - 8.5rem);min-height:calc(100svh - 8.5rem)}
